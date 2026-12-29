@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "starspot:block/optical_telescope"
+    }
+  }
+}
